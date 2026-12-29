@@ -1,6 +1,6 @@
 <!-- Japanese Pixel-Art Anime Hero Banner -->
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Tokyo Twilight Pixel-Art Coding Rooftop" />
+  <img src="./assets/banner.gif" width="100%" alt="Tokyo Twilight Pixel-Art Coding Rooftop" />
 
   <br />
 
@@ -37,7 +37,7 @@
 <table>
   <tr>
     <td width="250" align="center" valign="middle">
-      <img src="./assets/character.png" width="230" alt="Shawn Pixel Anime Character" />
+      <img src="./assets/character.gif" width="230" alt="Shawn Pixel Anime Character" />
     </td>
     <td valign="middle">
 
@@ -126,7 +126,7 @@ contact:    📫 sondc.workspace@gmail.com
 
 <!-- Japanese Pixel-Art Twilight Train Footer -->
 <div align="center">
-  <img src="./assets/footer.png" width="100%" alt="Japanese Pixel-Art Coastal Train & Mount Fuji Twilight" />
+  <img src="./assets/footer.gif" width="100%" alt="Japanese Pixel-Art Coastal Train & Mount Fuji Twilight" />
   <br />
   <sub>✦ Thanks for stopping by — またね (See you around) ✦</sub>
 </div>
