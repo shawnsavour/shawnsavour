@@ -1,6 +1,6 @@
-<!-- Japanese Pixel-Art Anime Hero Banner -->
+<!-- Hanoi, Vietnam Pixel-Art Anime Hero Banner -->
 <div align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Tokyo Twilight Pixel-Art Coding Rooftop" />
+  <img src="./assets/banner.gif" width="100%" alt="Hanoi Vietnam Twilight Pixel-Art Coding Rooftop" />
 
   <br /><br />
 
