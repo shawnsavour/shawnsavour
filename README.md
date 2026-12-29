@@ -2,13 +2,18 @@
 <div align="center">
   <img src="./assets/banner.gif" width="100%" alt="Tokyo Twilight Pixel-Art Coding Rooftop" />
 
+  <br /><br />
+
+  <!-- Magical Anime Girl Casting Pixel SHAWN -->
+  <img src="./assets/shawn-magic.gif" width="460" alt="Anime Magical Girl Casting SHAWN" />
+
   <br />
 
   <!-- Retro Pixel Typing Subtitle -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Silkscreen&size=18&duration=3000&pause=1100&color=F472B6&center=true&vCenter=true&width=640&height=44&lines=HI%2C+I%27M+SHAWN+%2F%2F+WELCOME;DEVSECOPS+%26+CLOUD+ENGINEER;AWS+%2F+GCP+%2F+KUBERNETES+%2F+IAC;METAL+%2F+LO-FI+%2F+JAZZ+%26+CODE" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Silkscreen&size=18&duration=3000&pause=1100&color=DB2777&center=true&vCenter=true&width=640&height=44&lines=HI%2C+I%27M+SHAWN+%2F%2F+WELCOME;DEVSECOPS+%26+CLOUD+ENGINEER;AWS+%2F+GCP+%2F+KUBERNETES+%2F+IAC;METAL+%2F+LO-FI+%2F+JAZZ+%26+CODE" />
-    <img alt="Shawn Typing Subtitle" src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=18&duration=3000&pause=1100&color=F472B6&center=true&vCenter=true&width=640&height=44&lines=HI%2C+I%27M+SHAWN+%2F%2F+WELCOME;DEVSECOPS+%26+CLOUD+ENGINEER;AWS+%2F+GCP+%2F+KUBERNETES+%2F+IAC;METAL+%2F+LO-FI+%2F+JAZZ+%26+CODE" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Silkscreen&size=16&duration=3000&pause=1100&color=F472B6&center=true&vCenter=true&width=580&height=36&lines=DEVSECOPS+%26+CLOUD+ENGINEER;AWS+%2F+GCP+%2F+KUBERNETES+%2F+IAC;METAL+%2F+LO-FI+%2F+JAZZ+%26+CODE" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Silkscreen&size=16&duration=3000&pause=1100&color=DB2777&center=true&vCenter=true&width=580&height=36&lines=DEVSECOPS+%26+CLOUD+ENGINEER;AWS+%2F+GCP+%2F+KUBERNETES+%2F+IAC;METAL+%2F+LO-FI+%2F+JAZZ+%26+CODE" />
+    <img alt="Shawn Typing Subtitle" src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=16&duration=3000&pause=1100&color=F472B6&center=true&vCenter=true&width=580&height=36&lines=DEVSECOPS+%26+CLOUD+ENGINEER;AWS+%2F+GCP+%2F+KUBERNETES+%2F+IAC;METAL+%2F+LO-FI+%2F+JAZZ+%26+CODE" />
   </picture>
 
   <br />
