@@ -64,17 +64,17 @@ contact:    📫 sondc.workspace@gmail.com
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,gcp,terraform,ansible,docker,kubernetes,linux,bash,python,go&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,gcp,terraform,ansible,docker,kubernetes,linux,bash,python,go&theme=light" />
-    <img src="https://skillicons.dev/icons?i=aws,gcp,terraform,ansible,docker,kubernetes,linux,bash,python,go&theme=dark" alt="Cloud, Infra and Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cgcp%2Cterraform%2Cansible%2Cdocker%2Ckubernetes%2Clinux%2Cbash%2Cpython%2Cgo&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cgcp%2Cterraform%2Cansible%2Cdocker%2Ckubernetes%2Clinux%2Cbash%2Cpython%2Cgo&theme=light" />
+    <img src="https://skillicons.dev/icons?i=aws%2Cgcp%2Cterraform%2Cansible%2Cdocker%2Ckubernetes%2Clinux%2Cbash%2Cpython%2Cgo&theme=dark" alt="Cloud, Infra and Languages" />
   </picture>
 
   <br />
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,gitlab,github,githubactions,prometheus,grafana,kafka,rabbitmq,redis,vim&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,gitlab,github,githubactions,prometheus,grafana,kafka,rabbitmq,redis,vim&theme=light" />
-    <img src="https://skillicons.dev/icons?i=git,gitlab,github,githubactions,prometheus,grafana,kafka,rabbitmq,redis,vim&theme=dark" alt="DevOps, Observability and Tools" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgitlab%2Cgithub%2Cgithubactions%2Cprometheus%2Cgrafana%2Ckafka%2Crabbitmq%2Credis%2Cvim&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgitlab%2Cgithub%2Cgithubactions%2Cprometheus%2Cgrafana%2Ckafka%2Crabbitmq%2Credis%2Cvim&theme=light" />
+    <img src="https://skillicons.dev/icons?i=git%2Cgitlab%2Cgithub%2Cgithubactions%2Cprometheus%2Cgrafana%2Ckafka%2Crabbitmq%2Credis%2Cvim&theme=dark" alt="DevOps, Observability and Tools" />
   </picture>
 
 </div>
